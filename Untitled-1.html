@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio — Farah Filzah (311140)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-serif-accent { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-rose-50/60 text-stone-800 antialiased selection:bg-rose-800 selection:text-white">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-rose-200/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#home" class="text-lg font-extrabold tracking-wider text-rose-950">
+                    FARAH<span class="text-rose-600">.PORTFOLIO</span>
+                </a>
+                <div class="hidden lg:flex space-x-6 text-xs font-bold uppercase tracking-wider text-stone-600">
+                    <a href="#home" class="hover:text-rose-700 transition">Home</a>
+                    <a href="#about" class="hover:text-rose-700 transition">About / Overview</a>
+                    <a href="#assignment1" class="hover:text-rose-700 transition">Assignment 1</a>
+                    <a href="#assignment2" class="hover:text-rose-700 transition">Assignment 2</a>
+                    <a href="#gallery" class="hover:text-rose-700 transition">Gallery / Process</a>
+                    <a href="#reflection" class="hover:text-rose-700 transition">Reflection / Strategy</a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-rose-950 hover:text-rose-700 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-rose-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
+            <a href="#home" class="block py-2 hover:text-rose-700">Home</a>
+            <a href="#about" class="block py-2 hover:text-rose-700">About / Project Overview</a>
+            <a href="#assignment1" class="block py-2 hover:text-rose-700">Assignment 1 / Visual Design</a>
+            <a href="#assignment2" class="block py-2 hover:text-rose-700">Assignment 2 / Audio-Visual</a>
+            <a href="#gallery" class="block py-2 hover:text-rose-700">Gallery / Process</a>
+            <a href="#reflection" class="block py-2 hover:text-rose-700">Reflection / Strategy</a>
+        </div>
+    </nav>
+
+    <!-- ================= 1. HOME ================= -->
+    <section id="home" class="min-h-screen flex items-center pt-24 pb-16 px-4 bg-gradient-to-br from-rose-100 via-pink-50 to-white border-b border-rose-200">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-10 items-center">
+            <div class="flex justify-center">
+                <div class="w-60 h-60 rounded-3xl bg-white border-4 border-rose-300 flex flex-col items-center justify-center text-rose-900 overflow-hidden shadow-xl">
+                    <img src="profil.jpg" alt="Farah Filzah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
+                    <div class="hidden flex-col items-center justify-center p-4 text-center">
+                        <i class="fas fa-user-circle text-6xl mb-2 text-rose-300"></i>
+                        <span class="text-xs font-semibold text-rose-800">Farah Filzah</span>
+                        <span class="text-[10px] text-stone-400 mt-1">(Simpan gambar profil sebagai profil.jpg)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="md:col-span-2 text-center md:text-left">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-rose-900 text-white text-xs font-bold uppercase tracking-widest mb-4">
+                    Integrated Product Digital Portfolio
+                </span>
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-rose-950 tracking-tight mb-2">
+                    Farah Filzah
+                </h1>
+                <p class="text-rose-700 font-bold text-sm mb-5">
+                    Matric No: 311140 &bull; Universiti Utara Malaysia (UUM)
+                </p>
+                <p class="text-stone-600 leading-relaxed mb-6 text-base">
+                    A digital media student passionate about visual communication, brand storytelling, and multimedia design. This digital portfolio showcases my semester-long integrated promotional campaign for <strong>Glad2Glow Brightening Cleanser</strong>, combining print design, audio-visual production, and web publishing under one cohesive visual identity.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-3">
+                    <a href="#about" class="px-6 py-3 bg-rose-900 hover:bg-rose-800 text-white font-bold text-sm rounded-xl transition shadow-md">
+                        Explore Campaign
+                    </a>
+                    <a href="#assignment1" class="px-6 py-3 bg-white hover:bg-rose-100 text-rose-950 font-bold text-sm rounded-xl border border-rose-300 transition">
+                        View Poster & Video
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 2. ABOUT / PROJECT OVERVIEW ================= -->
+    <section id="about" class="py-20 px-4 bg-white border-b border-rose-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-rose-600 text-xs font-bold uppercase tracking-widest">Section 02</span>
+                <h2 class="text-3xl font-extrabold text-rose-950 mt-1">About / Project Overview</h2>
+                <p class="text-stone-500 text-sm mt-2">Campaign Theme: <em>"Glow Naturally, Shine Confidently"</em> — Glad2Glow Milk Amino Acids Brightening Cleanser (80g).</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-rose-50/70 border border-rose-200 p-6 rounded-2xl">
+                    <div class="w-11 h-11 rounded-xl bg-rose-900 text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-rose-950 mb-2">Campaign Purpose</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        To promote the <strong>Glad2Glow Brightening Cleanser</strong> as an affordable, gentle, and effective daily facial wash. The campaign highlights its key active ingredients—<strong>Amino Acids, Milk Extract, and Niacinamide</strong>—that deliver deep cleansing while keeping skin hydrated and naturally radiant.
+                    </p>
+                </div>
+                <div class="bg-rose-50/70 border border-rose-200 p-6 rounded-2xl">
+                    <div class="w-11 h-11 rounded-xl bg-rose-900 text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-rose-950 mb-2">Target Audience</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Young adults, university students, and skincare beginners (aged 18–28) in Malaysia who seek gentle, non-stripping skincare products that brighten dull skin and fit seamlessly into an active daily routine.
+                    </p>
+                </div>
+                <div class="bg-rose-50/70 border border-rose-200 p-6 rounded-2xl">
+                    <div class="w-11 h-11 rounded-xl bg-rose-900 text-white flex items-center justify-center mb-4">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-rose-950 mb-2">Semester Campaign Brief</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        An integrated cross-media marketing campaign connecting static print design (<strong>Assignment 1: A3 Promotional Poster</strong>), dynamic storytelling (<strong>Assignment 2: Promotional Video</strong>), and interactive web publishing (<strong>Assignment 3: Digital Portfolio</strong>) linked to <strong>@Glad2glow.my</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. ASSIGNMENT 1 / VISUAL DESIGN ================= -->
+    <section id="assignment1" class="py-20 px-4 bg-rose-50/50 border-b border-rose-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-rose-600 text-xs font-bold uppercase tracking-widest">Section 03</span>
+                <h2 class="text-3xl font-extrabold text-rose-950 mt-1">Assignment 1 / Visual Design</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 items-start">
+                <!-- Paparan Poster A3 -->
+                <div class="bg-white border border-rose-200 p-4 rounded-2xl shadow-md">
+                    <div class="bg-rose-100 rounded-xl overflow-hidden flex flex-col items-center justify-center min-h-[380px]">
+                        <img src="poster.jpg" alt="Glad2Glow A3 Promotional Poster" class="w-full h-auto object-contain rounded-lg">
+                    </div>
+                    <p class="text-center text-xs text-stone-500 mt-3 font-medium">
+                        Figure 1: A3 Promotional Poster — Glad2Glow Brightening Cleanser
+                    </p>
+                </div>
+
+                <!-- Rasional & Bukti Proses -->
+                <div class="space-y-6">
+                    <div class="bg-white border border-rose-200 p-6 rounded-2xl shadow-sm">
+                        <h3 class="text-lg font-bold text-rose-950 mb-3">Design Rationale</h3>
+                        <ul class="space-y-2.5 text-stone-600 text-sm leading-relaxed">
+                            <li><strong>Colour Palette:</strong> Soft pastel pink gradient paired with deep maroon badges creates a clean, feminine, and trustworthy skincare aesthetic while maintaining strong text contrast.</li>
+                            <li><strong>Visual Hierarchy & Composition:</strong> The hero product bottle is centered amidst a dynamic milk-splash graphic to visually emphasize its creamy, hydrating <em>Milk Extract</em> formulation.</li>
+                            <li><strong>Typography & Callouts:</strong> Circular badges on the left highlight core benefits (<em>Brightens Skin, Gentle Formula, Deep Cleansing</em>), while pill-shaped maroon tags on the right showcase active ingredients (<em>Amino Acids, Milk Extract, Niacinamide</em>).</li>
+                            <li><strong>Tagline & Social Call-to-Action:</strong> The italic serif tagline <em>"Glow Naturally, Shine Confidently"</em> anchors the base alongside Instagram and TikTok handles (<strong>@Glad2glow.my</strong>).</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white border border-rose-200 p-6 rounded-2xl shadow-sm">
+                        <h3 class="text-lg font-bold text-rose-950 mb-2">Adobe Illustrator Process Evidence</h3>
+                        <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                            Designed in <strong>Adobe Illustrator</strong> using vector shape building, gradient meshes for the background, custom typography alignment, drop shadows for depth, and layered clipping masks to blend the milk splash seamlessly around the product packaging.
+                        </p>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="h-36 bg-rose-50 rounded-xl flex flex-col items-center justify-center text-xs text-rose-800 border border-dashed border-rose-300 overflow-hidden p-2 text-center">
+                                <img src="ai-process1.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="w-full h-full object-cover rounded-lg">
+                                <span><i class="fas fa-layer-group block text-lg mb-1 text-rose-400"></i>[Screenshot Layer 1: ai-process1.jpg]</span>
+                            </div>
+                            <div class="h-36 bg-rose-50 rounded-xl flex flex-col items-center justify-center text-xs text-rose-800 border border-dashed border-rose-300 overflow-hidden p-2 text-center">
+                                <img src="ai-process2.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="w-full h-full object-cover rounded-lg">
+                                <span><i class="fas fa-vector-square block text-lg mb-1 text-rose-400"></i>[Screenshot Artboard 2: ai-process2.jpg]</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 4. ASSIGNMENT 2 / AUDIO-VISUAL ================= -->
+    <section id="assignment2" class="py-20 px-4 bg-white border-b border-rose-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-rose-600 text-xs font-bold uppercase tracking-widest">Section 04</span>
+                <h2 class="text-3xl font-extrabold text-rose-950 mt-1">Assignment 2 / Audio-Visual</h2>
+            </div>
+            <div class="bg-rose-50/60 border border-rose-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="aspect-video bg-rose-950 flex flex-col items-center justify-center text-white border-b border-rose-200">
+                    <video controls class="w-full h-full" poster="poster.jpg">
+                        <source src="promo-video.mp4" type="video/mp4">
+                        Pelayar anda tidak menyokong paparan video terus.
+                    </video>
+                </div>
+                <div class="p-6 sm:p-8 bg-white">
+                    <h3 class="text-xl font-bold text-rose-950 mb-3">Production Description</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed mb-4">
+                        This promotional video translates the visual identity of the <strong>Glad2Glow Brightening Cleanser</strong> poster into an engaging motion narrative. The storyline follows a relatable daily skincare routine—addressing dull and tired skin after classes, demonstrating the gentle foaming texture of the cleanser, and revealing a fresh, glowing complexion.
+                    </p>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        <strong>Technical Execution:</strong> Filmed with soft natural lighting to match the clean pastel aesthetic, edited with smooth jump-cuts, kinetic text callouts highlighting <em>Amino Acids, Milk Extract, and Niacinamide</em>, upbeat background music, and crisp water/foam sound effects (SFX) ending with the campaign tagline <em>"Glow Naturally, Shine Confidently"</em>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 5. GALLERY / PROCESS ================= -->
+    <section id="gallery" class="py-20 px-4 bg-rose-50/50 border-b border-rose-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-rose-600 text-xs font-bold uppercase tracking-widest">Section 05</span>
+                <h2 class="text-3xl font-extrabold text-rose-950 mt-1">Gallery / Process</h2>
+                <p class="text-stone-500 text-sm mt-2">Pre-production storyboarding, Adobe Illustrator & video editing timelines, and behind-the-scenes documentation.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white border border-rose-200 rounded-2xl overflow-hidden shadow-sm">
+                    <div class="h-48 bg-rose-100 flex items-center justify-center text-xs text-rose-800 p-4 text-center">
+                        <img src="gallery1.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="w-full h-full object-cover">
+                        <span>[Simpan gambar Storyboard sebagai gallery1.jpg]</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-rose-950 text-sm">1. Storyboard & Concept Sketch</h4>
+                        <p class="text-stone-500 text-xs mt-1 leading-relaxed">Initial scene planning, shot angles, and visual layout drafts for the Glad2Glow cleanser campaign.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-rose-200 rounded-2xl overflow-hidden shadow-sm">
+                    <div class="h-48 bg-rose-100 flex items-center justify-center text-xs text-rose-800 p-4 text-center">
+                        <img src="gallery2.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="w-full h-full object-cover">
+                        <span>[Simpan screenshot Editing Timeline sebagai gallery2.jpg]</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-rose-950 text-sm">2. Post-Production & Editing</h4>
+                        <p class="text-stone-500 text-xs mt-1 leading-relaxed">Multi-track video timeline, colour grading to match pastel pink tones, and audio synchronization.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-rose-200 rounded-2xl overflow-hidden shadow-sm">
+                    <div class="h-48 bg-rose-100 flex items-center justify-center text-xs text-rose-800 p-4 text-center">
+                        <img src="gallery3.jpg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" class="w-full h-full object-cover">
+                        <span>[Simpan gambar BTS / Class Exercise sebagai gallery3.jpg]</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold text-rose-950 text-sm">3. Product Shoot & Class Exercises</h4>
+                        <p class="text-stone-500 text-xs mt-1 leading-relaxed">Behind-the-scenes lighting setup for product photography and digital media lab exercises.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. REFLECTION / STRATEGY ================= -->
+    <section id="reflection" class="py-20 px-4 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-rose-600 text-xs font-bold uppercase tracking-widest">Section 06</span>
+                <h2 class="text-3xl font-extrabold text-rose-950 mt-1">Reflection / Strategy</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-rose-50/70 border border-rose-200 p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold text-rose-950 mb-3 flex items-center gap-2">
+                        <i class="fas fa-chess text-rose-700"></i> Campaign Integration Strategy
+                    </h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        To ensure strong brand recall across print, video, and web platforms, a unified design system was maintained throughout Assignments 1, 2, and 3. The signature pastel pink and maroon colour scheme, key product benefits (<em>Brightens Skin, Gentle Formula, Deep Cleansing</em>), and tagline <em>"Glow Naturally, Shine Confidently"</em> serve as consistent visual anchors that bridge the static A3 poster with the motion video and this web portfolio.
+                    </p>
+                </div>
+                <div class="bg-rose-50/70 border border-rose-200 p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold text-rose-950 mb-3 flex items-center gap-2">
+                        <i class="fas fa-lightbulb text-rose-700"></i> Key Decisions & Reflection
+                    </h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">
+                        Developing this integrated portfolio strengthened my understanding of cross-media adaptation and web usability. Key decisions included optimizing high-resolution Adobe Illustrator artwork for fast web loading, structuring clear navigation across all six required sections, and ensuring responsive readability across desktop and mobile screens.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="py-8 bg-rose-950 text-rose-200 text-center text-xs">
+        <p class="font-semibold">&copy; <span id="year"></span> Farah Filzah (311140) &mdash; Glad2Glow Integrated Product Digital Portfolio.</p>
+        <p class="text-rose-400 mt-1">Campaign Socials: @Glad2glow.my (Instagram &bull; TikTok)</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
